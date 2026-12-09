@@ -11,7 +11,7 @@ Define a realistic weekly learning plan and target completion pace.
 
 ## Acceptance criteria
 
-- [x] Weekly availability documented
-- [x] Minimum study time documented
-- [x] Phase-based completion approach accepted
-- [x] No fixed deadline set
+- [ ] Weekly availability documented
+- [ ] Minimum study time documented
+- [ ] Phase-based completion approach accepted
+- [ ] No fixed deadline set
